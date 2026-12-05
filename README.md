@@ -1,4 +1,10 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/fangjiahao296-glitch/tiny-checkers-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/fangjiahao296-glitch/tiny-checkers-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # Tiny checkers engine (4 KB)
+
+Entry for the [make.fun tiny checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
 An 8x8 English checkers engine in a single 4 KB `main.py` (Python 3.13,
 stdlib only). Bitboard negamax with iterative deepening on a fixed node
